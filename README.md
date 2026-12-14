@@ -3,6 +3,6 @@ Effect plugin inspired by the m1cr0c05m pedal
 
 https://trelva-effect.github.io/betatest/
 
-Updated vst3 to Version 1.0.5
+Updated vst3 to Version 1.0.7
 added Standalone .exe
 and more design choices
