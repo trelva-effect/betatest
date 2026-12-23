@@ -1,7 +1,7 @@
 ﻿LICENCES OF THIS WEBSITE
 
 The pictures, the texts and the manuals belong to DeepBlueMind.
-The licences of the plugin itself are in LICENSES.md in the download.
+The licences of the plugin itself are in THIRD-PARTY-NOTICES.txt in the download.
 
 This website also contains:
 

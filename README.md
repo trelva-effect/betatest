@@ -1,10 +1,10 @@
 # TRELVA
 
-**Granular effect and looper plugin for Windows, by DeepBlueMind.** VST3 and standalone, test version 1.0.18.
+**Granular effect and looper plugin for Windows, by DeepBlueMind.** VST3 and standalone, test version 1.0.20.
 
 [![TRELVA, granular effect and looper plugin for Windows](img/share.jpg)](https://trelva-effect.github.io/betatest/)
 
-### [Visit the website](https://trelva-effect.github.io/betatest/) · [Download Trelva.zip](https://trelva-effect.github.io/betatest/Trelva.zip) (7.2 MB)
+### [Visit the website](https://trelva-effect.github.io/betatest/) · [Download Trelva.zip](https://trelva-effect.github.io/betatest/Trelva.zip) (7.7 MB)
 
 Trelva turns ordinary sounds into evolving textures, rhythmic echoes and atmospheric soundscapes.
 
